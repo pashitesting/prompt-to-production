@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+PM-202401,Pothole,Standard,The category 'Pothole' was chosen because the term 'pothole' was explicitly found.,
+PM-202402,Pothole,Urgent,The category 'Pothole' was chosen because the term 'pothole' was explicitly found. The priority is Urgent due to the severity keyword 'child' present in the text.,
+PM-202406,Flooding,Standard,The category 'Flooding' was chosen because the term 'flood/water/rain' was explicitly found.,
+PM-202408,Other,Standard,"The category 'Other' was chosen because multiple conflicting categories matched (flood/water/rain, drain/manhole) causing ambiguity.",NEEDS_REVIEW
+PM-202410,Streetlight,Standard,The category 'Streetlight' was chosen because the term 'streetlight/light/dark' was explicitly found.,
+PM-202411,Streetlight,Urgent,The category 'Streetlight' was chosen because the term 'streetlight/light/dark' was explicitly found. The priority is Urgent due to the severity keyword 'hazard' present in the text.,
+PM-202413,Waste,Standard,The category 'Waste' was chosen because the term 'waste/garbage/animal/dump' was explicitly found.,
+PM-202418,Noise,Standard,The category 'Noise' was chosen because the term 'music/noise' was explicitly found.,
+PM-202419,Road Damage,Standard,The category 'Road Damage' was chosen because the term 'road surface/crack/tiles broken' was explicitly found.,
+PM-202420,Drain Blockage,Urgent,The category 'Drain Blockage' was chosen because the term 'drain/manhole' was explicitly found. The priority is Urgent due to the severity keyword 'injury' present in the text.,
+PM-202427,Flooding,Standard,The category 'Flooding' was chosen because the term 'flood/water/rain' was explicitly found.,
+PM-202428,Waste,Standard,The category 'Waste' was chosen because the term 'waste/garbage/animal/dump' was explicitly found.,
+PM-202430,Other,Standard,"The category 'Other' was chosen because multiple conflicting categories matched (streetlight/light/dark, heritage) causing ambiguity.",NEEDS_REVIEW
+PM-202433,Waste,Standard,The category 'Waste' was chosen because the term 'waste/garbage/animal/dump' was explicitly found.,
+PM-202446,Road Damage,Urgent,The category 'Road Damage' was chosen because the term 'road surface/crack/tiles broken' was explicitly found. The priority is Urgent due to the severity keyword 'fell' present in the text.,
